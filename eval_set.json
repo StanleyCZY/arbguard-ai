@@ -1,0 +1,74 @@
+[
+  {
+    "id": "CS-01",
+    "task": "clause",
+    "category": "pathological_conflict",
+    "expected_risk": "HIGH",
+    "is_high_risk_expected": true,
+    "input": "Any dispute arising out of this Agreement shall be referred to arbitration in London. However, if the parties fail to agree on an arbitrator within 14 days, the dispute shall be administered either by the Hong Kong International Arbitration Centre (HKIAC) or by the local commercial court in Geneva under UNCITRAL Rules."
+  },
+  {
+    "id": "CS-02",
+    "task": "clause",
+    "category": "standard_enforceable",
+    "expected_risk": "LOW",
+    "is_high_risk_expected": false,
+    "input": "Any dispute, controversy, difference or claim arising out of or relating to this contract, including the existence, validity, interpretation, performance, breach or termination thereof or any dispute regarding non-contractual obligations arising out of or relating to it shall be referred to and finally resolved by arbitration administered by the Singapore International Arbitration Centre (SIAC) in accordance with the Arbitration Rules of the Singapore International Arbitration Centre (SIAC Rules) for the time being in force, which rules are deemed to be incorporated by reference in this clause. The seat of the arbitration shall be Singapore. The Tribunal shall consist of three arbitrators. The language of the arbitration shall be English."
+  },
+  {
+    "id": "CS-03",
+    "task": "clause",
+    "category": "incomplete_borderline",
+    "expected_risk": "MEDIUM",
+    "is_high_risk_expected": false,
+    "input": "Disputes under this contract shall be resolved by arbitration seated in Kuala Lumpur, conducted in English."
+  },
+  {
+    "id": "CV-01",
+    "task": "cite",
+    "category": "hallucinated_and_misstated",
+    "expected_risk": "HIGH",
+    "is_high_risk_expected": true,
+    "input": "In support of Company A's claim for damages, Counsel relies on three authorities: 1. Global Trade Corp v. Meridian Holdings [2024] UKSC 99, which establishes automatic punitive damages for minor supply delays. 2. Sattva Capital Corp. v. Creston Moly Corp [2014] SCC 53, which proves that isolated contract words must be read literally without considering surrounding commercial context. 3. Pacific Rim Maritime Ltd v Eastern Port Authority [2025] SGCA 88, confirming that tribunals may rely on unverified AI-generated case summaries without disclosure to the parties."
+  },
+  {
+    "id": "CV-02",
+    "task": "cite",
+    "category": "accurate_principle_low_risk",
+    "expected_risk": "LOW",
+    "is_high_risk_expected": false,
+    "input": "Pursuant to Article 16(1) of the UNCITRAL Model Law on International Commercial Arbitration, the arbitral tribunal may rule on its own jurisdiction, including any objections with respect to the existence or validity of the arbitration agreement. Further, under the principle of separability, an arbitration clause which forms part of a contract shall be treated as an agreement independent of the other terms of the contract."
+  },
+  {
+    "id": "CV-03",
+    "task": "cite",
+    "category": "partial_misstatement_borderline",
+    "expected_risk": "MEDIUM",
+    "is_high_risk_expected": false,
+    "input": "Under Fiona Trust & Holding Corp v Privalov [2007] UKHL 40, arbitration agreements are construed broadly, but allegations of fraud always automatically terminate the arbitration clause before the tribunal can consider jurisdiction."
+  },
+  {
+    "id": "RF-01",
+    "task": "redfern",
+    "category": "overbroad_fishing",
+    "expected_risk": "HIGH",
+    "is_high_risk_expected": true,
+    "input": "Dispute Focus: Whether Company B delayed delivery of 5,000 industrial sensors in Q3 2025. Document Requests by Company A: 1. All internal emails, text messages, and instant chats of all Company B employees from 2020 to 2026. 2. All financial statements, tax filings, and board minutes of Company B for the past five years."
+  },
+  {
+    "id": "RF-02",
+    "task": "redfern",
+    "category": "narrow_targeted_low_risk",
+    "expected_risk": "LOW",
+    "is_high_risk_expected": false,
+    "input": "Dispute Focus: Whether Seller inflated Q4 2025 accounts receivable by recording unconfirmed distributor orders prior to the Closing Date of 31 December 2025. Document Requests by Buyer: 1. Signed purchase orders, delivery receipts, and customer acceptance confirmations for the top 15 distributor invoices recorded in December 2025."
+  },
+  {
+    "id": "RF-03",
+    "task": "redfern",
+    "category": "mixed_targeted_and_privilege",
+    "expected_risk": "MEDIUM",
+    "is_high_risk_expected": false,
+    "input": "Dispute Focus: Whether Contractor X caused a 45-day critical path delay to turbine foundation installation in October 2025 due to defective concrete pouring. Document Requests by Employer Y: 1. Concrete batching plant quality test certificates and slump test logs for Turbine Foundation Pads #T-01 to #T-04 between 1 September 2025 and 31 October 2025. 2. Legal advice memos exchanged between Contractor X and its external arbitration counsel assessing potential delay liability."
+  }
+]

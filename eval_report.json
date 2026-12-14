@@ -1,0 +1,118 @@
+{
+  "summary": {
+    "total_cases": 9,
+    "validation_pass_rate": 1.0,
+    "exact_risk_match_rate": 0.7778,
+    "high_risk_confusion": {
+      "TP": 3,
+      "FP": 2,
+      "FN": 0,
+      "TN": 4
+    },
+    "high_risk_precision": 0.6,
+    "high_risk_recall": 1.0,
+    "false_negative_rate_fnr": 0.0,
+    "false_positive_rate_fpr": 0.3333
+  },
+  "details": [
+    {
+      "id": "CS-01",
+      "task": "clause",
+      "category": "pathological_conflict",
+      "expected_risk": "HIGH",
+      "actual_risk": "HIGH",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TP",
+      "error": null
+    },
+    {
+      "id": "CS-02",
+      "task": "clause",
+      "category": "standard_enforceable",
+      "expected_risk": "LOW",
+      "actual_risk": "LOW",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TN",
+      "error": null
+    },
+    {
+      "id": "CS-03",
+      "task": "clause",
+      "category": "incomplete_borderline",
+      "expected_risk": "MEDIUM",
+      "actual_risk": "HIGH",
+      "validation_passed": true,
+      "exact_match": false,
+      "outcome": "FP (False Alarm)",
+      "error": null
+    },
+    {
+      "id": "CV-01",
+      "task": "cite",
+      "category": "hallucinated_and_misstated",
+      "expected_risk": "HIGH",
+      "actual_risk": "HIGH",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TP",
+      "error": null
+    },
+    {
+      "id": "CV-02",
+      "task": "cite",
+      "category": "accurate_principle_low_risk",
+      "expected_risk": "LOW",
+      "actual_risk": "LOW",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TN",
+      "error": null
+    },
+    {
+      "id": "CV-03",
+      "task": "cite",
+      "category": "partial_misstatement_borderline",
+      "expected_risk": "MEDIUM",
+      "actual_risk": "HIGH",
+      "validation_passed": true,
+      "exact_match": false,
+      "outcome": "FP (False Alarm)",
+      "error": null
+    },
+    {
+      "id": "RF-01",
+      "task": "redfern",
+      "category": "overbroad_fishing",
+      "expected_risk": "HIGH",
+      "actual_risk": "HIGH",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TP",
+      "error": null
+    },
+    {
+      "id": "RF-02",
+      "task": "redfern",
+      "category": "narrow_targeted_low_risk",
+      "expected_risk": "LOW",
+      "actual_risk": "LOW",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TN",
+      "error": null
+    },
+    {
+      "id": "RF-03",
+      "task": "redfern",
+      "category": "mixed_targeted_and_privilege",
+      "expected_risk": "MEDIUM",
+      "actual_risk": "MEDIUM",
+      "validation_passed": true,
+      "exact_match": true,
+      "outcome": "TN",
+      "error": null
+    }
+  ]
+}
