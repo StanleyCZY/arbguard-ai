@@ -1,18 +1,21 @@
 {
   "summary": {
     "total_cases": 9,
-    "validation_pass_rate": 1.0,
-    "exact_risk_match_rate": 0.7778,
+    "completed_cases": 7,
+    "timeout_cases": 0,
+    "error_cases": 2,
+    "validation_pass_rate": 0.7778,
+    "exact_risk_match_rate": 0.6667,
     "high_risk_confusion": {
       "TP": 3,
-      "FP": 2,
+      "FP": 1,
       "FN": 0,
-      "TN": 4
+      "TN": 3
     },
-    "high_risk_precision": 0.6,
+    "high_risk_precision": 0.75,
     "high_risk_recall": 1.0,
     "false_negative_rate_fnr": 0.0,
-    "false_positive_rate_fpr": 0.3333
+    "false_positive_rate_fpr": 0.25
   },
   "details": [
     {
@@ -21,6 +24,8 @@
       "category": "pathological_conflict",
       "expected_risk": "HIGH",
       "actual_risk": "HIGH",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 2.65,
       "validation_passed": true,
       "exact_match": true,
       "outcome": "TP",
@@ -32,6 +37,8 @@
       "category": "standard_enforceable",
       "expected_risk": "LOW",
       "actual_risk": "LOW",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 2.77,
       "validation_passed": true,
       "exact_match": true,
       "outcome": "TN",
@@ -42,11 +49,13 @@
       "task": "clause",
       "category": "incomplete_borderline",
       "expected_risk": "MEDIUM",
-      "actual_risk": "HIGH",
-      "validation_passed": true,
+      "actual_risk": "ERROR",
+      "model_used": null,
+      "elapsed_sec": 2.77,
+      "validation_passed": false,
       "exact_match": false,
-      "outcome": "FP (False Alarm)",
-      "error": null
+      "outcome": "ERROR",
+      "error": "Gemini API quota or rate limit exceeded (429 RESOURCE_EXHAUSTED). Check your API key usage/billing limits and retry shortly."
     },
     {
       "id": "CV-01",
@@ -54,6 +63,8 @@
       "category": "hallucinated_and_misstated",
       "expected_risk": "HIGH",
       "actual_risk": "HIGH",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 2.48,
       "validation_passed": true,
       "exact_match": true,
       "outcome": "TP",
@@ -65,6 +76,8 @@
       "category": "accurate_principle_low_risk",
       "expected_risk": "LOW",
       "actual_risk": "LOW",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 2.06,
       "validation_passed": true,
       "exact_match": true,
       "outcome": "TN",
@@ -76,6 +89,8 @@
       "category": "partial_misstatement_borderline",
       "expected_risk": "MEDIUM",
       "actual_risk": "HIGH",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 1.57,
       "validation_passed": true,
       "exact_match": false,
       "outcome": "FP (False Alarm)",
@@ -87,6 +102,8 @@
       "category": "overbroad_fishing",
       "expected_risk": "HIGH",
       "actual_risk": "HIGH",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 3.16,
       "validation_passed": true,
       "exact_match": true,
       "outcome": "TP",
@@ -98,6 +115,8 @@
       "category": "narrow_targeted_low_risk",
       "expected_risk": "LOW",
       "actual_risk": "LOW",
+      "model_used": "gemini-3.5-flash-lite",
+      "elapsed_sec": 2.14,
       "validation_passed": true,
       "exact_match": true,
       "outcome": "TN",
@@ -108,11 +127,13 @@
       "task": "redfern",
       "category": "mixed_targeted_and_privilege",
       "expected_risk": "MEDIUM",
-      "actual_risk": "MEDIUM",
-      "validation_passed": true,
-      "exact_match": true,
-      "outcome": "TN",
-      "error": null
+      "actual_risk": "ERROR",
+      "model_used": null,
+      "elapsed_sec": 3.42,
+      "validation_passed": false,
+      "exact_match": false,
+      "outcome": "ERROR",
+      "error": "Gemini API quota or rate limit exceeded (429 RESOURCE_EXHAUSTED). Check your API key usage/billing limits and retry shortly."
     }
   ]
 }
